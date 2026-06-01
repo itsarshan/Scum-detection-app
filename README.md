@@ -120,18 +120,8 @@ To modify the model or sensor ranges, edit the following in `app.py`:
 - **Model parameters**: Modify `RandomForestClassifier()` initialization
 - **Threshold ranges**: Update values in the reference table
 
-## 📝 License
-
-[Add your license information here]
 
 ## 👤 Author
 
 Created for Tata Steel Manufacturing
 
-## 📞 Support
-
-For issues or questions, please contact the development team.
-
----
-
-**Last Updated**: June 2026
